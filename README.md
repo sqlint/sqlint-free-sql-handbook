@@ -1,40 +1,30 @@
-# The Free SQL Handbook
+# SQL from Zero to Interview-Ready
 
-**A practical guide to learning SQL, solving real-world business problems, and preparing for SQL interviews.**
+A free, practical SQL handbook covering everything from database fundamentals to advanced SQL and interview preparation.
 
-Learn SQL through structured explanations, practical examples, hands-on exercises, and business case studies.
+**27 Chapters · 10 Business Case Studies · 398 Pages**
+
+## Download the Free Handbook
+
+| Format | Download |
+|---|---|
+| PDF | [Download PDF](https://github.com/sqlint/sqlint-free-sql-handbook/raw/main/SQL-Handbook.pdf) |
+| EPUB | [Download EPUB](https://github.com/sqlint/sqlint-free-sql-handbook/raw/main/SQL-Handbook.epub) |
+| Markdown | [Read the Markdown version](SQL-Handbook.md) |
 
 ## What You'll Learn
 
-- SQL fundamentals and query writing
-- Filtering, sorting, and aggregation
-- Joins, subqueries, and CTEs
-- Window functions
-- Advanced SQL techniques
-- Real-world business case studies
-- SQL interview questions and problem-solving
+- SQL fundamentals and core querying
+- Filtering, sorting and aggregation
+- Joins, subqueries and CTEs
+- Window functions and advanced SQL
+- SQL for business analytics
+- 10 practical business case studies
+- SQL interview preparation
 
-## Book Highlights
+## Practise Alongside the Book
 
-- 27 chapters across 6 learning parts
-- 10 business case studies
-- Practical examples using SQLite
-- A continuous Brew & Bite business dataset
-- Worked examples, mini-labs, and solutions
-- Common SQL mistakes and interview preparation
-- Four appendices for additional reference
-
-## Get the Book
-
-The complete handbook will be available here as a free download.
-
-## Practise SQL for Free
-
-Use the companion learning platform:
-
-**[SqlInt.com](https://sqlint.com)**
-
-Explore:
+Visit **[SqlInt.com](https://sqlint.com)** to practise SQL for free.
 
 - [SQL Practice](https://sqlint.com/sql-practice)
 - [SQL Questions](https://sqlint.com/questions)
@@ -42,16 +32,12 @@ Explore:
 - [SQL Case Studies](https://sqlint.com/case-studies)
 - [Learn SQL](https://sqlint.com/learn-sql)
 
-## Who Is This Book For?
+## Sharing Permissions
 
-- Students learning SQL
-- Beginners entering data analytics
-- Data analysts improving their SQL skills
-- Professionals preparing for SQL interviews
-- Anyone who wants to practise SQL through business scenarios
+This handbook is free to read and share in its original, unmodified form, with its branding and attribution intact. Editing, rebranding, commercial redistribution or republishing requires written permission from SqlInt.
 
 ---
 
 **Learn SQL. Think analytically. Solve real problems.**
 
-Companion platform: [https://sqlint.com](https://sqlint.com)
+Created by [SqlInt](https://sqlint.com).
