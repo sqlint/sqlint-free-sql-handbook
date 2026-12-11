@@ -12,6 +12,20 @@ A free, practical SQL handbook covering everything from database fundamentals to
 | EPUB | [Download EPUB](https://github.com/sqlint/sqlint-free-sql-handbook/raw/main/SQL-Handbook.epub) |
 | Markdown | [Read the Markdown version](SQL-Handbook.md) |
 
+
+## SQL Quick Notes
+
+A concise, visual revision companion for learning and revising SQL. Covers 26 SQL topics, from database fundamentals to advanced analytics, along with a dedicated interview playbook.
+
+**What's included:**
+- 26 SQL topics covering Beginner to Expert levels
+- Syntax and practical examples with actual query output
+- Key concepts, rules and common mistakes
+- Interview questions and answers
+- 67-page PDF for quick learning and revision
+
+**[Download SQL Quick Notes (PDF)](https://github.com/sqlint/sqlint-free-sql-handbook/raw/main/SQLint_Notes.pdf)**
+
 ## What You'll Learn
 
 - SQL fundamentals and core querying
